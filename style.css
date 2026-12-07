@@ -12,6 +12,9 @@ body {
     width: 100px;
     height: auto;
 }
+.status{
+  text-align: center;
+}
 
 a {
     color: white;
